@@ -128,7 +128,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- Content ---------- */
 main.wrap { padding-block: 8px 72px; }
-.lead { font-size: 1.12rem; margin: 36px 0 0; }
+.lead { font-size: 1.12rem; line-height: 1.65; max-width: 38em; margin: 40px 0 0; color: var(--fg); }
 
 h2 {
   display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px;
