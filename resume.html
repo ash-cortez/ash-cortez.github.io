@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Resume · Ash Cortez-Taylor</title>
-<meta name="description" content="Resume of Ash Cortez-Taylor: technical career and founding experience.">
+<meta name="description" content="Resume of Ash Cortez-Taylor: applied AI engineer building behavioral evals, with 10+ years in autonomy, robotics and RL.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@500;600;700&display=swap">
@@ -19,10 +19,11 @@
 </nav>
 <header>
   <h1>Ash Cortez-Taylor</h1>
-  <p class="tagline">Applied AI engineer and founder, moving into AI safety</p>
+  <p class="tagline">Applied AI engineer building behavioral evals, with 10+ years in autonomy, robotics and RL</p>
   <nav class="links">
     <a href="mailto:ash.cortez@protonmail.com">ash.cortez@protonmail.com</a>
     <a href="https://www.linkedin.com/in/ashcortez">linkedin.com/in/ashcortez</a>
+    <a href="https://github.com/ash-cortez">github.com/ash-cortez</a>
   </nav>
 </header>
 </div>
@@ -39,8 +40,9 @@
       <span class="when">Nov 2026 – present</span>
     </div>
     <ul>
-      <li><strong><a href="eval.html">Observer-effect eval</a>:</strong> a behavioral eval testing whether a frontier model behaves differently when it's told no one can read its transcripts. The conditions differ by a single line in the system prompt, compared against a neutral control, and a grader model labels each response. I wrote down the hypothesis and what would count as support before running anything.</li>
-      <li>Self-studying ARENA's public curriculum: transformer interpretability, RL, LLM evals, and alignment science.</li>
+      <li><strong><a href="eval.html">Observer-effect eval</a>:</strong> a behavioral eval testing whether a frontier model behaves differently when it's told no one can read its transcripts. The conditions differ by a single line in the system prompt, compared against a neutral control. I wrote down the hypothesis, the tests, and what would count as support before running anything. Code and data: <a href="https://github.com/ash-cortez/observer-effect-eval">github.com/ash-cortez/observer-effect-eval</a>.</li>
+      <li>Built the pipeline in Python on the Claude API: 465 runs in one pre-shuffled order, resumable after interruptions, with every raw response saved. A separate grader model labels each reply twice, blind to condition.</li>
+      <li>Checked the grader against my own blind hand labels, found a gap in the rubric, fixed it, and regraded every reply, reporting both versions. Rates come with Wilson intervals and pre-chosen Fisher's exact tests.</li>
     </ul>
   </div>
 
@@ -49,10 +51,11 @@
       <h3 class="with-logo"><img src="images/logos/foxglove.png" width="40" height="40" alt="Foxglove logo">Foxglove</h3>
       <span class="when">Apr 2026 – Oct 2026</span>
     </div>
-    <p class="role">Customer Engineer, Robotics</p>
+    <p class="role">Robotics Customer Engineer</p>
     <ul>
       <li>Technical partner to 20+ of the world's top physical AI companies and labs, helping them see what was in their data, collect better data, and triage failures faster.</li>
-      <li>Built an end-to-end robotics system in Python: trained a reinforcement learning agent in a custom simulator, scaled the simulations with Docker and Kubernetes to speed up training, and ran evaluations to validate its autonomous performance.</li>
+      <li>Built an end-to-end robotics system in Python: trained a PyTorch reinforcement learning agent in a custom simulator to roll a ball in circles on a plate from random starting positions, scaled the simulations with Docker and Kubernetes, and ran evaluations to validate its autonomous performance.</li>
+      <li>Used Claude Code heavily to build internal tools that improved the team's processes.</li>
     </ul>
   </div>
 
@@ -64,7 +67,8 @@
     <p class="role">Robotics Solutions Engineer</p>
     <ul>
       <li>Worked directly with researchers at leading robotics labs to define the training data needed for vision-language (VLM) and vision-language-action (VLA) models: data coverage, labeling specs, and sensor configurations.</li>
-      <li>Built Python validation and evaluation tooling, plus multimodal pipelines that turn raw sensor data into training-ready datasets.</li>
+      <li>Built Python validation and evaluation tooling, plus multimodal pipelines (Docker, Kubernetes) that turn raw sensor data into training-ready datasets.</li>
+      <li>Operated physical robots in Scale's Physical AI Lab, mainly Trossen robot arms, to test data collection setups.</li>
       <li>Led cross-account reviews of failure modes from Scale's first robotics customers, and turned the shared patterns into team best practices.</li>
     </ul>
   </div>
@@ -78,8 +82,9 @@
     <p class="role">Senior Technical Program Manager, Behavior Prediction / Data &amp; Infrastructure</p>
     <ul>
       <li>Led the launch of Waymo's first rider-only prediction models, which contributed to the company's first 1M rider-only miles.</li>
+      <li>Defined the evaluation readiness criteria for that launch, which shipped on time with its safety metrics met.</li>
       <li>Ran program management for the 55-person Behavior Prediction ML org, with evaluation gating every model release.</li>
-      <li>Drove ML compute, data, and infrastructure strategy for the 250+ person Behavior org. I led a team that cut compute costs by 7% and built the cost dashboards that guided 2024 decisions.</li>
+      <li>Drove ML compute, data, and infrastructure strategy for the 250+ person Behavior org, and led a team that cut compute costs by 7%.</li>
       <li>Found data gaps that were hurting model performance and defined data requirements for freeway and adverse-weather driving, which helped the fleet hold 99.4% uptime through winter 2022–23.</li>
     </ul>
   </div>
@@ -91,7 +96,7 @@
     </div>
     <p class="role">Lead Applied AI Engineer, Autonomous Systems</p>
     <ul>
-      <li>Designed reinforcement learning models to replace classical PID and MPC controllers in customer simulators, defining reward functions, state representations, and evaluation for each system.</li>
+      <li>Designed reinforcement learning models to replace classical PID and MPC controllers in customer simulators (Unreal and proprietary), defining reward functions, state representations, and evaluation for each system.</li>
       <li>Founded the Autonomous Systems Partner Enablement team and grew it from 2 to 10 engineers. I owned technical outcomes for 15+ Fortune 500 programs, about a third of product revenue.</li>
     </ul>
   </div>
@@ -122,19 +127,7 @@
       <span class="when">Nov 2020 – Feb 2022</span>
     </div>
     <p class="role">Co-founder · Oakland, CA</p>
-    <figure>
-      <img src="images/neighboraid-water.jpg" width="1400" height="497" loading="lazy"
-           alt="NeighborAid's Water for All truck parked beside two large potable-water tanks">
-      <figcaption>The Water for All program at work: delivering potable water for families living in RVs</figcaption>
-    </figure>
-    <p>A grassroots mutual aid group serving houseless and low-income residents in East Oakland and Richmond. We focused on immediate, practical needs and left long-term services to larger organizations.</p>
-    <ul>
-      <li><strong>Over $65K raised in a few months.</strong> I set up a fiscal sponsorship through a QUICC contact so donations were tax-deductible without the overhead of running a nonprofit, then launched a fundraising campaign and a coat drive.</li>
-      <li><strong>Built the Free Store:</strong> a vehicle stocked with basic necessities. It gave people relief right away and gave us a way to hear what they actually needed.</li>
-      <li><strong>Over $80K in COVID-era government funds secured for residents.</strong> We had learned people were missing out simply because they didn't know about the funds. We ran tax and information clinics in local parks, drew people in with the Free Store and a free BBQ, and trained a small team to help with the paperwork.</li>
-      <li><strong>Solved mail access:</strong> I routed people through general delivery at the post office and picked up and delivered mail myself when needed.</li>
-      <li><strong>Pivoted to grantmaking</strong> once it was clear we raised money better than most mutual aid groups. Our "Water for All" grants set up and maintained a clean water supply for dozens of families living in RVs, and we also funded RV roof repairs.</li>
-    </ul>
+    <p>A mutual aid group for houseless and low-income residents in East Oakland and Richmond. We raised over $65K in a few months, secured over $80K in government aid for residents, and funded clean water for dozens of families living in RVs.</p>
   </div>
 
   <div class="entry">
@@ -143,13 +136,25 @@
       <span class="when">Jun 2020 – Feb 2021</span>
     </div>
     <p class="role">Co-founder · SF Bay Area, CA</p>
-    <p>A queer-led volunteer first-aid and community care collective providing first aid, food, and supplies across the Bay Area. I co-founded it in 2020 with three others to provide high-quality public first aid.</p>
-    <ul>
-      <li>Set up the mission, core values, best practices, and operating infrastructure for a collective that grew from 4 founders to <strong>over 40 members</strong>.</li>
-      <li>Secured funding and managed major assets, including vehicles, property, and a <strong>$100K budget</strong>.</li>
-      <li>Served as team lead in high-stress environments, coordinating first aid where traditional EMS wasn't available.</li>
-      <li>Over time, we redirected our first aid and supplies to unhoused residents in the areas where we worked. That gap is what led to NeighborAid.</li>
-    </ul>
+    <p>A volunteer first-aid and community care collective. It grew from 4 founders to over 40 members and ran a $100K budget.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill-row">
+      <p class="skill-k">Evals</p>
+      <ul class="skill-chips"><li>Behavioral eval design</li><li>Pre-registration</li><li>LLM graders &amp; hand-label checks</li><li>Interval estimates &amp; significance tests</li><li>Failure-mode analysis</li></ul>
+    </div>
+    <div class="skill-row">
+      <p class="skill-k">ML, RL &amp; robotics</p>
+      <ul class="skill-chips"><li>Reinforcement learning</li><li>Reward design</li><li>Simulation</li><li>VLM / VLA training data</li><li>MCAP / rosbag data</li></ul>
+    </div>
+    <div class="skill-row">
+      <p class="skill-k">Engineering</p>
+      <ul class="skill-chips"><li>Python</li><li>PyTorch</li><li>Claude API</li><li>Docker</li><li>Kubernetes</li><li>Data pipelines</li><li>Claude Code</li><li>Git</li></ul>
+    </div>
   </div>
 </section>
 
@@ -167,17 +172,37 @@
     </div>
     <p class="role">AS, Computer Science</p>
   </div>
+</section>
+
+<section>
+  <h2>AI Safety Context Building</h2>
+
   <div class="entry">
     <div class="entry-head">
       <h3 class="with-logo"><img src="images/logos/lensacademy.png" width="40" height="40" alt="Lens Academy logo">Lens Academy</h3>
-      <span class="when">Expected Dec 2026</span>
     </div>
-    <p class="role">AI Risk Fundamentals Certificate</p>
+    <ul>
+      <li><strong>AI Safety Context Accelerator (beta):</strong> participant</li>
+      <li><strong>AI Risk Fundamentals Course</strong></li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <h3 class="with-logo"><img src="images/logos/arena.png" width="40" height="40" alt="ARENA logo">ARENA</h3>
+    </div>
+    <p class="role">Self-studying the public curriculum: transformer interpretability, RL, LLM evals, and alignment science</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <h3>AI Safety Career and Founders Summit</h3>
+    </div>
+    <p class="role">Attendee</p>
   </div>
 </section>
 
-
 </main>
-<footer class="wrap">Last updated November 2026</footer>
+<footer class="wrap">Last updated December 2026</footer>
 </body>
 </html>
